@@ -1,0 +1,27 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore Expo and build artifacts
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Ignore logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Ignore local system files
+.DS_Store
+Thumbs.db
+
+# Ensure specific project files are NOT ignored (if needed)
+!app.json
+!App.tsx
+!eas.json
